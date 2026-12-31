@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://t-portfolio-gamma.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaheertalha123)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:zaheertalha123@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thack3d@gmail.com)
 
 ## 🤖 AI Engineering
 
@@ -20,12 +20,6 @@
 - 👨‍🏫 **Teaching**: Cyber Security Instructor at Spacebar Training International; designed and recorded pentesting courses for Hunarmand Punjab (48 lectures) and Skill Bridge Pakistan (24 lectures)
 - 🌍 **Community**: Hack The Box Lahore Ambassador and Meetup Host, supporting a 4,000+ member learner community
 - 🎤 **2026 HTB meetups hosted**: HTB Meetup x UMT (Jan), x BBT (Feb), x NIIT (May), x UCP (Jul) and x AQSEC (Aug)
-
-### Security work
-
-- **CTF Platform**: Django, PostgreSQL and Docker platform with team scoring, hints, encrypted flags and event scheduling, used to host CTF events
-- **Nessus VAPT lab**: isolated lab assessment that found weak TLS, untrusted certificates, SMB signing not required and SSH Terrapin (CVE-2023-48795), with documented remediation
-- **AI app security labs**: HTB meetup labs on attacking AI applications
 
 ## 🏆 Highlights
 
@@ -64,4 +58,4 @@
 
 ## 📫 Open to
 
-AI engineering roles, plus junior penetration testing, VAPT, AppSec and SOC roles. Reach me on [LinkedIn](https://www.linkedin.com/in/zaheertalha123) or at zaheertalha123@gmail.com.
+AI engineering roles, plus junior penetration testing, VAPT, AppSec and SOC roles. Reach me on [LinkedIn](https://www.linkedin.com/in/zaheertalha123) or at thack3d@gmail.com.
